@@ -1,0 +1,27 @@
+{
+  "model": "Simple Average Ensemble",
+  "dataset": "OpenStack_2024_2025",
+  "base_models": [
+    "Naive Forecast",
+    "ARIMA",
+    "LightGBM",
+    "LSTM",
+    "PatchTST"
+  ],
+  "weights": {
+    "Naive Forecast": 0.2,
+    "ARIMA": 0.2,
+    "LightGBM": 0.2,
+    "LSTM": 0.2,
+    "PatchTST": 0.2
+  },
+  "horizons": [
+    5,
+    15,
+    30,
+    60
+  ],
+  "learned_weights": false,
+  "test_performance_used": false,
+  "prediction_clipping": false
+}

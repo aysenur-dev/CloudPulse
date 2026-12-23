@@ -1,0 +1,65 @@
+{
+  "model": "Weighted Ensemble",
+  "dataset": "OpenStack_2024_2025",
+  "base_models": [
+    "Naive Forecast",
+    "ARIMA",
+    "LightGBM",
+    "LSTM",
+    "PatchTST"
+  ],
+  "prediction_columns": [
+    "pred_naive",
+    "pred_arima",
+    "pred_lightgbm",
+    "pred_lstm",
+    "pred_patchtst"
+  ],
+  "weight_columns": [
+    "w_naive",
+    "w_arima",
+    "w_lightgbm",
+    "w_lstm",
+    "w_patchtst"
+  ],
+  "horizons": [
+    5,
+    15,
+    30,
+    60
+  ],
+  "training_folds": [
+    "Fold_1",
+    "Fold_2",
+    "Fold_3"
+  ],
+  "weight_rule": "Inverse_Past_OOF_MAE",
+  "weight_epsilon": 1e-08,
+  "minimum_regime_observations": 1000,
+  "unknown_regime_label": "Bilinmiyor",
+  "unknown_regime_fallback": "Horizon_Aware",
+  "small_group_fallback": "Horizon_Aware",
+  "validation_weight_training": false,
+  "realized_regime_weight_training": false,
+  "test_performance_used": false,
+  "prediction_clipping": false,
+  "protocol_sha256": "ab1d2d327f600567938df8f2b32c3801d50fa07403efe71f136b5868f8bfc30a",
+  "weights": [
+    {
+      "fold": "Final",
+      "model": "Weighted Ensemble",
+      "tahmin_dakika": 0,
+      "observed_regime": "Tum",
+      "grup_gozlemi": 4697141,
+      "agirlik_ogrenme_gozlemi": 4697141,
+      "kaynak_foldlar": "Fold_1, Fold_2, Fold_3",
+      "agirlik_yontemi": "Inverse_Past_OOF_MAE",
+      "agirlik_toplami": 1.0,
+      "w_naive": 0.20220577336894016,
+      "w_arima": 0.16034902205660648,
+      "w_lightgbm": 0.25555293502772847,
+      "w_lstm": 0.2000046102982676,
+      "w_patchtst": 0.18188765924845732
+    }
+  ]
+}

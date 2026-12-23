@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+*.log
+*.parquet
+*.pt
+*.db
+*.zip
+data/
+models/
+
+# Local deployment source bundle
+bundle_sources/

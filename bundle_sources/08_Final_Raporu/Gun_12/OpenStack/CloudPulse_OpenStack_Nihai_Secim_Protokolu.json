@@ -1,0 +1,33 @@
+{
+  "dataset": "OpenStack_2024_2025",
+  "doi": "10.17632/trvb5k4x5m.2",
+  "server_count": 35,
+  "horizons": [
+    5,
+    15,
+    30,
+    60
+  ],
+  "primary_metric": "MAE",
+  "selection_data": "Validation",
+  "selection_rule": [
+    "Minimum_MAE",
+    "Minimum_RMSE",
+    "Minimum_MASE",
+    "Minimum_Absolute_Bias",
+    "Alphabetical_Model_Name"
+  ],
+  "selected_models": {
+    "5": "LightGBM",
+    "15": "LightGBM",
+    "30": "LightGBM",
+    "60": "LightGBM"
+  },
+  "research_model": "Regime-Aware Ensemble",
+  "baseline_model": "Naive Forecast",
+  "simple_ensemble_model": "Simple Average Ensemble",
+  "test_performance_used": false,
+  "test_based_reselection_allowed": false,
+  "validation_sha256": "22b18bc8d63cb726f118a5c6bf662c0678b67c2bd2eafc1c145ea9508bbb3937",
+  "ensemble_protocol_sha256": "ab1d2d327f600567938df8f2b32c3801d50fa07403efe71f136b5868f8bfc30a"
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "dataset": "OpenStack_2024_2025",
+  "sources": {
+    "model:ARIMA_Final_Parametreler.csv": {
+      "path": "06_Model_Sonuclari/Gun_12/OpenStack/ARIMA/ARIMA_Final_Parametreler.csv",
+      "sha256": "4b41e388d5d8e6bf86517c76c1e68897a453a28a11b71ade7857ada2df664640",
+      "size_bytes": 6005
+    },
+    "model:LSTM_Final.pt": {
+      "path": "06_Model_Sonuclari/Gun_12/OpenStack/LSTM/LSTM_Final.pt",
+      "sha256": "ff76ed8dc9be33dbe3f31dcef03e0b8e8b001269b119aede51d3a98307ef15d1",
+      "size_bytes": 21238
+    },
+    "model:PatchTST_Final.pt": {
+      "path": "06_Model_Sonuclari/Gun_12/OpenStack/PatchTST/PatchTST_Final.pt",
+      "sha256": "7641b51d3179f70b84547fc6d449e0f8497770956c0f77972b0cab4a824b403c",
+      "size_bytes": 49693
+    },
+    "model:LightGBM_Final_5dk.txt": {
+      "path": "06_Model_Sonuclari/Gun_12/OpenStack/LightGBM/LightGBM_Final_5dk.txt",
+      "sha256": "60d21428d149502b51c3c8c164cd20b75dd03a462d6cbefa0a0a0079e2672a26",
+      "size_bytes": 481435
+    },
+    "model:LightGBM_Final_15dk.txt": {
+      "path": "06_Model_Sonuclari/Gun_12/OpenStack/LightGBM/LightGBM_Final_15dk.txt",
+      "sha256": "397b255021e0c3f7e5089e5fb4180b8d11155aa4cb615d6102959509ba885bf1",
+      "size_bytes": 480892
+    },
+    "model:LightGBM_Final_30dk.txt": {
+      "path": "06_Model_Sonuclari/Gun_12/OpenStack/LightGBM/LightGBM_Final_30dk.txt",
+      "sha256": "9a4e4fb63355e53f311e2720821bbf3abfdd11c6ae3b4ba901b785f19694a616",
+      "size_bytes": 479743
+    },
+    "model:LightGBM_Final_60dk.txt": {
+      "path": "06_Model_Sonuclari/Gun_12/OpenStack/LightGBM/LightGBM_Final_60dk.txt",
+      "sha256": "c65c762355d63264ddc418a208ccdbf104dfceea57f74c025b65e8a37fa72e46",
+      "size_bytes": 480226
+    },
+    "model:OpenStack_Simple_Average_Ensemble.json": {
+      "path": "06_Model_Sonuclari/Gun_12/OpenStack/Simple_Average_Ensemble/OpenStack_Simple_Average_Ensemble.json",
+      "sha256": "a7225dfe1451adc550931b37462339e97514ebe4eb9c11192be8275a6d339f0a",
+      "size_bytes": 446
+    },
+    "model:OpenStack_Weighted_Ensemble.json": {
+      "path": "06_Model_Sonuclari/Gun_12/OpenStack/Weighted_Ensemble/OpenStack_Weighted_Ensemble.json",
+      "sha256": "76c6603b7be8d8928985c45a2148237b01dccf0a0fead59ae497f208361e0b20",
+      "size_bytes": 1540
+    },
+    "model:OpenStack_Horizon_Aware_Ensemble.json": {
+      "path": "06_Model_Sonuclari/Gun_12/OpenStack/Horizon_Aware_Ensemble/OpenStack_Horizon_Aware_Ensemble.json",
+      "sha256": "ddf217dd7a2cf43dfdd9f62908e57c36f232184b2179522697b71fb0bc9e5ef4",
+      "size_bytes": 3167
+    },
+    "model:OpenStack_Regime_Aware_Ensemble.json": {
+      "path": "06_Model_Sonuclari/Gun_12/OpenStack/Regime_Aware_Ensemble/OpenStack_Regime_Aware_Ensemble.json",
+      "sha256": "7ce985d35d11f65c65e0936a5a1fce3b7ca6c22271e66a765cfc70350315f9e8",
+      "size_bytes": 9591
+    },
+    "data:Train": {
+      "path": "02_Veri_Seti/Islenmis_Veriler/Gun_12/OpenStack/OpenStack_Train.parquet",
+      "sha256": "6dd37041ab862ee9b19180d75ae89212ccbc0c9c552d6cc88daa7f2411a1868b",
+      "size_bytes": 17337303
+    },
+    "data:Validation": {
+      "path": "02_Veri_Seti/Islenmis_Veriler/Gun_12/OpenStack/OpenStack_Validation.parquet",
+      "sha256": "918ecfb567fff4ac6145a1d1a0f5d02b782754e12123d3ab1264c3237700d2e1",
+      "size_bytes": 5092451
+    },
+    "data:Test": {
+      "path": "02_Veri_Seti/Islenmis_Veriler/Gun_12/OpenStack/OpenStack_Test.parquet",
+      "sha256": "ff0ada7849c24a0eb2928bfdb77a7535914d255117eaec630afa6089dcc5cb47",
+      "size_bytes": 5099992
+    },
+    "regime_thresholds": {
+      "path": "08_Final_Raporu/Gun_12/OpenStack/OpenStack_Rejim_Esikleri.csv",
+      "sha256": "b96fef43bd8f8a05c97262e9d07347c0cb59041eec4d0adaa69a0c2831007623",
+      "size_bytes": 46558
+    },
+    "mase_scales": {
+      "path": "08_Final_Raporu/Gun_12/OpenStack/OpenStack_MASE_Olcekleri.csv",
+      "sha256": "ad7d7cab9e072f195bc0f63bff00414ab16673e84d7bb147d8ff7c9e9b4c2f59",
+      "size_bytes": 9137
+    },
+    "ensemble_weights": {
+      "path": "08_Final_Raporu/Gun_12/OpenStack/OpenStack_Ensemble_Nihai_Agirliklar.csv",
+      "sha256": "71369d679eb600790eb5034cc5b913f806c6a0a40ea40ddb0077e0790ff72f41",
+      "size_bytes": 4484
+    },
+    "test_predictions:5": {
+      "path": "06_Model_Sonuclari/Gun_13/OpenStack/Test_Tahminleri/OpenStack_Dokuz_Model_Test_5dk.parquet",
+      "sha256": "40b3e4ada61a7a7a6717112e21eeb1dd628d5dccc126b9e79bad084799dd2968",
+      "size_bytes": 45017562
+    },
+    "test_predictions:15": {
+      "path": "06_Model_Sonuclari/Gun_13/OpenStack/Test_Tahminleri/OpenStack_Dokuz_Model_Test_15dk.parquet",
+      "sha256": "1879454a7247ad042da59e8f646ce0b9427cae25fb1a3277d2c7e82d03bdc055",
+      "size_bytes": 44929113
+    },
+    "test_predictions:30": {
+      "path": "06_Model_Sonuclari/Gun_13/OpenStack/Test_Tahminleri/OpenStack_Dokuz_Model_Test_30dk.parquet",
+      "sha256": "9177b359c0f2ee610721a4bba21a24320b1b7ee938b07cf0e7dbc26207d363d6",
+      "size_bytes": 44929723
+    },
+    "test_predictions:60": {
+      "path": "06_Model_Sonuclari/Gun_13/OpenStack/Test_Tahminleri/OpenStack_Dokuz_Model_Test_60dk.parquet",
+      "sha256": "ba7169ff0c4739f3966164ae138badaa0f1f1c1724980deb2abc294f3073680f",
+      "size_bytes": 44687684
+    },
+    "test_performance": {
+      "path": "09_Calisma_Gunlugu/Gun_13/Gun_13_Nihai_Test_Sonuclari.csv",
+      "sha256": "1079d67873dcb772457f3055b1a61283e5e9ac68e81df05f9e3fc9e7843b9235",
+      "size_bytes": 6291
+    },
+    "protocol:CloudPulse_OpenStack_Nihai_Secim_Protokolu.json": {
+      "path": "08_Final_Raporu/Gun_12/OpenStack/CloudPulse_OpenStack_Nihai_Secim_Protokolu.json",
+      "sha256": "65963d20fdede40cdab266c9dc80c122bd59ea007df150d8efef5f45f768f34c",
+      "size_bytes": 868
+    },
+    "protocol:CloudPulse_OpenStack_Bagimsiz_Test_Protokolu.json": {
+      "path": "08_Final_Raporu/Gun_12/OpenStack/CloudPulse_OpenStack_Bagimsiz_Test_Protokolu.json",
+      "sha256": "c37fa1d2bb5f03ec87607a9be2b1775e9fe20d9159bed9c3efeda188addca0cc",
+      "size_bytes": 16514
+    }
+  }
+}

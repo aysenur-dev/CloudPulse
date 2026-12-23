@@ -1,0 +1,113 @@
+{
+  "model": "Horizon-Aware Ensemble",
+  "dataset": "OpenStack_2024_2025",
+  "base_models": [
+    "Naive Forecast",
+    "ARIMA",
+    "LightGBM",
+    "LSTM",
+    "PatchTST"
+  ],
+  "prediction_columns": [
+    "pred_naive",
+    "pred_arima",
+    "pred_lightgbm",
+    "pred_lstm",
+    "pred_patchtst"
+  ],
+  "weight_columns": [
+    "w_naive",
+    "w_arima",
+    "w_lightgbm",
+    "w_lstm",
+    "w_patchtst"
+  ],
+  "horizons": [
+    5,
+    15,
+    30,
+    60
+  ],
+  "training_folds": [
+    "Fold_1",
+    "Fold_2",
+    "Fold_3"
+  ],
+  "weight_rule": "Inverse_Past_OOF_MAE",
+  "weight_epsilon": 1e-08,
+  "minimum_regime_observations": 1000,
+  "unknown_regime_label": "Bilinmiyor",
+  "unknown_regime_fallback": "Horizon_Aware",
+  "small_group_fallback": "Horizon_Aware",
+  "validation_weight_training": false,
+  "realized_regime_weight_training": false,
+  "test_performance_used": false,
+  "prediction_clipping": false,
+  "protocol_sha256": "ab1d2d327f600567938df8f2b32c3801d50fa07403efe71f136b5868f8bfc30a",
+  "weights": [
+    {
+      "fold": "Final",
+      "model": "Horizon-Aware Ensemble",
+      "tahmin_dakika": 5,
+      "observed_regime": "Tum",
+      "grup_gozlemi": 1174422,
+      "agirlik_ogrenme_gozlemi": 1174422,
+      "kaynak_foldlar": "Fold_1, Fold_2, Fold_3",
+      "agirlik_yontemi": "Inverse_Past_OOF_MAE",
+      "agirlik_toplami": 1.0,
+      "w_naive": 0.19369669842689574,
+      "w_arima": 0.1908820183070301,
+      "w_lightgbm": 0.2448046638914169,
+      "w_lstm": 0.19076135918966294,
+      "w_patchtst": 0.1798552601849943
+    },
+    {
+      "fold": "Final",
+      "model": "Horizon-Aware Ensemble",
+      "tahmin_dakika": 15,
+      "observed_regime": "Tum",
+      "grup_gozlemi": 1173690,
+      "agirlik_ogrenme_gozlemi": 1173690,
+      "kaynak_foldlar": "Fold_1, Fold_2, Fold_3",
+      "agirlik_yontemi": "Inverse_Past_OOF_MAE",
+      "agirlik_toplami": 0.9999999999999999,
+      "w_naive": 0.19865449361567905,
+      "w_arima": 0.17538232521121808,
+      "w_lightgbm": 0.2535921168371577,
+      "w_lstm": 0.1955666458762606,
+      "w_patchtst": 0.17680441845968453
+    },
+    {
+      "fold": "Final",
+      "model": "Horizon-Aware Ensemble",
+      "tahmin_dakika": 30,
+      "observed_regime": "Tum",
+      "grup_gozlemi": 1175203,
+      "agirlik_ogrenme_gozlemi": 1175203,
+      "kaynak_foldlar": "Fold_1, Fold_2, Fold_3",
+      "agirlik_yontemi": "Inverse_Past_OOF_MAE",
+      "agirlik_toplami": 1.0,
+      "w_naive": 0.20315771592989795,
+      "w_arima": 0.15504251141928108,
+      "w_lightgbm": 0.25439763470659355,
+      "w_lstm": 0.2017586478502273,
+      "w_patchtst": 0.1856434900940001
+    },
+    {
+      "fold": "Final",
+      "model": "Horizon-Aware Ensemble",
+      "tahmin_dakika": 60,
+      "observed_regime": "Tum",
+      "grup_gozlemi": 1173826,
+      "agirlik_ogrenme_gozlemi": 1173826,
+      "kaynak_foldlar": "Fold_1, Fold_2, Fold_3",
+      "agirlik_yontemi": "Inverse_Past_OOF_MAE",
+      "agirlik_toplami": 0.9999999999999999,
+      "w_naive": 0.20913521774359048,
+      "w_arima": 0.1364337730099003,
+      "w_lightgbm": 0.2642439845562601,
+      "w_lstm": 0.2076967358725281,
+      "w_patchtst": 0.18249028881772092
+    }
+  ]
+}
